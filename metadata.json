@@ -1,0 +1,8 @@
+{
+  "name": "ZEVRN",
+  "description": "ZEVRN — Wear Your Identity. Luxury Indian streetwear crafted in heavyweight cottons and architectural silhouettes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
